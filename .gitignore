@@ -1,0 +1,11 @@
+# Excel temporary and lock files
+~$*.xlsx
+~$*.xlsm
+~$*.docx
+*.tmp
+
+# OS / Explorer thumbnails & metadata
+Thumbs.db
+ehthumbs.db
+desktop.ini
+.DS_Store
