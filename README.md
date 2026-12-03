@@ -92,9 +92,6 @@ sales-data-analysis-excel/
 │       ├── Products.xlsx
 │       ├── Sales 2023.xlsx
 │       └── Sales 2024.xlsx
-├── docs/
-│   ├── project_brief_ar.md           # Original project specification (Arabic)
-│   └── technical_audit_log.md        # Summary of ETL, Model & Dashboard quality upgrades
 ├── power-query/
 │   └── queries.m                     # Live Power Query (M) script extracted from Project.xlsx
 ├── workbook/
